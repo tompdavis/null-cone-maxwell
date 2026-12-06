@@ -368,6 +368,41 @@ $c_M=199/90$ & conditional pass & (R1)\\
 \end{tabular}
 \end{center}
 
+
+\section{Zero-point focusing (Workstream H)}
+\textbf{By the paper's own equations the answer is (R2).} The clock (5.4) contains $e^{\hat\Xi_y(v)}$ with
+$\hat\Xi$ the Weyl-ordered sum of squares (4.16), and its expectation is a Wigner average of the full classical
+clock (5.14): zero-point shear is included. The paper states that $\langle\Omega_\cA|\hat{\bar u}_*|\Omega_\cA\rangle$
+can diverge, makes its existence argument ``at fixed angular and radial resolution'' (5.13), (C.17d), and
+its own contraction (C.27) grows like $N^2/s$.
+
+\textbf{Calculation} (\texttt{checks/H-zero-point}). Linearizing (C.17b) with the paper-like widths
+$(\Delta q_n)^2\propto1/(sn)$, equal for all $\ell,m$,
+\begin{equation}
+\langle\Xi_y(1)\rangle=0.030\,\kappa\,\frac{N^2L^2}{s},\qquad
+\frac{\Delta\Xi}{\langle\Xi\rangle}\sim N^{-1/2},
+\end{equation}
+with $\kappa=O(1)$ the normalization between the paper's $q_n$ and $z^\alpha$ (not determined). Because $\Xi$ is
+sharply peaked, $\Pr(\Xi\le1)$ falls from $0.87$ at $\langle\Xi\rangle=0.8$ to below $e^{-21}$ at
+$\langle\Xi\rangle=3.1$ and $e^{-166}$ at $12.4$. A clock reading $\bar u_*\le\ell(\mathcal D)$ needs
+$\Xi=O(\ln(\ell(\mathcal D)/b))$, so the Gaussian state overlaps the diamond only for resolutions
+\begin{equation}
+N^2L^2\lesssim\frac{30\,s}{\kappa}\ln\frac{\ell(\mathcal D)}{b}
+\quad\Longleftrightarrow\quad
+\lambda\gtrsim\lambda_*\approx0.3\sqrt{\ell_Pb}\quad(N=L,\ \kappa=1).
+\end{equation}
+The same threshold follows from the paper's own inequalities: (C.17d) needs
+$L_{\rm mult}\ge b\,e^{2\max\Xi}$ and (5.22) needs $L_{\rm mult}\lesssim4\ell(\mathcal D)$.
+A photon's zero-point $T_{vv}$ adds a comparable term.
+
+\textbf{What this does and does not show.} It shows that zero-point fluctuations count, and that beyond
+$\lambda_*$ the states of the diamond cannot be vacuum-like: their shear (and photon) fluctuations must be
+below vacuum level. It does not show that the Sen logarithm halves. The paper's \S5.5 computes the logarithm
+from a heat kernel with all modes down to $\ell_P$ treated as free; its \S5.2 shows the diamond state exists
+only at fixed resolution. Whether the modes between $\ell_P$ and $\lambda_*$ contribute the standard
+determinant is the open question. If they do not, the heat-kernel part of every coefficient changes, the
+paper's $106/45$ included.
+
 \section{Open points}
 \begin{itemize}
 \item Assumption 1: $\ell$-independent widths for the true state; corrections of the $-\psi(\ell+1)$ type would

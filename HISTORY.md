@@ -66,3 +66,16 @@ giving something like renormalization in the sense of Tao's smoothed sums (zeta(
 - New open question, about the paper itself: do zero-point fluctuations count against the focusing budget?
   If not (R1), the Sen test passes as in §6. If so (R2), the logarithmic window shrinks to
   sqrt(l_P b)..b and every coefficient halves, including the paper's own 106/45.
+
+## 9. Zero-point focusing (14:32-)
+- Tom: try the calculation; then write up, read, and perhaps email the author.
+- Read the paper's sections 5.1-5.2 and App. C. The clock includes zero-point shear by construction; the paper
+  says its vacuum expectation can diverge and argues existence of the diamond state at fixed resolution only.
+  So the answer to R1 vs R2 is R2, on the paper's own equations.
+- Numerics (checks/H-zero-point): <Xi> = 0.030 kappa N^2 L^2 / s; the probability of O(1) focusing drops from
+  0.87 to < e^-21 as <Xi> goes from 0.8 to 3.1. Threshold wavelength ~ 0.3 sqrt(l_P b).
+- CHANGED: section 8's framing. It is not open whether zero-point counts; it does. What is open is whether
+  the heat-kernel logarithm, which uses modes down to l_P, is consistent with a diamond whose states are
+  non-vacuum-like below sqrt(l_P b). We did not show the coefficient halves.
+- Status of the photon test: zero-mode correction 0 (derived); finiteness with photons (scaling level);
+  c_M = 199/90 conditional on the same assumption the paper makes for its own 106/45.
