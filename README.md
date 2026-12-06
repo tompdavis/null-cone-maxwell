@@ -13,9 +13,11 @@ Target: C_local = 398/90, i.e. c_M = 199/90 in the paper's variables (pure gravi
 - `notes/D-literature.md`: what Donnelly-Wall, Ball-Law-Wong, Kabat, Sen and Riello-Schiavina say, with equation numbers and verification flags.
 
 ## Current result
-C_edge = -(chi(S)/6 - 1) + z0. The first term is derived under stated assumptions. z0 = -1 (ultralocal
-measure on the corner U(1) zero mode) matches Sen; z0 = 0 (normalized Haar measure) misses by exactly one
-zero mode. Deciding between them is the open step.
+Conditional pass. Applying the paper's own fixed-charge zero-mode prescription (its eqs. D.56–D.65) to the
+Coulomb mode gives a Jacobian J_Q ∝ b/l_P (+1) and a removed mode (-1): net zero, so the photon contributes
+the local coefficient -26/90 and c_M = 199/90, Sen's value. Conditions and caveats are in
+`derivations/null-maxwell-corner.tex` §4. Not yet done: the same sum with the paper's physical (focusing)
+truncation in place of heat-kernel regularization.
 
 ## Ground rules
 Separate what a source states from our own derivation and from assumptions. Every number has a script.

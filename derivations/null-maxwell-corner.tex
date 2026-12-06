@@ -200,6 +200,86 @@ undetermined, and the density of states per unit $Q$ carries the Jacobian.
 Our expectation is 3a (it is what the canonical stretched-horizon computation of Ball--Law--Wong gives, and
 it mirrors the paper's own treatment of the area mode), but this is an expectation, not a derivation.
 
+
+\section{The measure test (Workstream F): which treatment the paper's own rules select}
+\subsection{What the paper does for a fixed corner charge}
+The paper has two different corner zero-mode treatments, and they are not interchangeable.
+\begin{itemize}
+\item \emph{Rotations} (5.89): the corner frames are integrated with normalized Haar measure, and
+\emph{all} spins $j$ enter the trace. The conjugate charge (angular momentum) is summed over.
+\item \emph{Area} (D.56)--(D.65): the corner charge $s=\cA/4G_N\hbar$ is \emph{fixed} by a delta function,
+written as an integral over its conjugate boost $\beta$ (D.56). The family of solutions $\phi_{n,s}$ gives a
+zero mode $v_n=\partial_s\phi_{n,s}$ of the Hessian (D.60). Its measure is fixed by ``the same inner product
+as in the graviton determinant'' (D.62), giving the Jacobian $\mathcal J_n$; the pair $(z,\beta)$ integrates to
+$\mathcal J_n$ (D.65), once in the numerator and $n$ times in the denominator of the replica ratio; and the
+mode is removed from the heat-kernel count, $k_{n,\perp}=k_n-1$ (5.92).
+\end{itemize}
+Sen's ensemble fixes the electric charge $Q$. So the $U(1)$ zero mode belongs to the second class: $Q$ is the
+analogue of the area, and the constant phase $\alpha_0$ (the chemical-potential direction) is the analogue of
+the boost $\beta$. The Haar treatment (Assumption 3b) is the wrong analogy. This is the paper's rule applied
+to Maxwell, not an extra assumption about the measure.
+
+\subsection{Maxwell version of (D.56)--(D.65)}
+\emph{Constraint.} $Q=\oint_S\Phi_S$ generates constant gauge transformations at $S$ (Section 2.4), so
+\begin{equation}
+\delta_{Q,Q_0}=e\int_0^{2\pi/e}\frac{d\beta'}{2\pi}\,e^{-i\beta'(Q-Q_0)} ,
+\end{equation}
+with $\beta'$ the constant corner phase. Gauss continuity at $S$ makes $Q$ common to all $n$ copies in the
+cyclic gluing, exactly as matching induced metrics makes the area common (D.13).
+
+\emph{Zero mode.} The Coulomb solutions $A_Q=Q\,A_1$, $A_1=\dfrac{dt}{4\pi r}$, form a one-parameter family of
+solutions on $\mathcal D_n$. Since the Maxwell action is quadratic and $A_1$ solves the field equations,
+$H_n(v,h)=\partial_Q\,\delta_hI|_{A_Q}=0$ for every $h$ compatible with the boundary conditions, with
+$v=\partial_QA_Q=A_1$ and $\delta_vQ=1$. This is the analogue of (D.60).
+
+\emph{Jacobian.} With the inner product of the vector determinant (ultralocal, in Planck units),
+\begin{equation}
+\mathcal J_Q^2=\frac{1}{\ell_P^2}\int_{\mathcal D_n}g^{ab}v_av_b\,dV .
+\end{equation}
+At fixed dimensionless coordinates $g_{ab}=b^2\bar g_{ab}$ (D.57), and the components of the one-form $A_1$
+are $b$-independent ($A_1=d\tau/4\pi x$ with $t=b\tau$, $r=bx$). Hence $g^{ab}dV\propto b^{2}$ and
+\begin{equation}
+\mathcal J_Q=c_n\,\frac{b}{\ell_P},\qquad \partial_b c_n=0 .
+\label{eq:JQ}
+\end{equation}
+Contrast with gravity: $h_{ab}=g_{ab}/s$ gives $\mathcal J_n^2={\rm Vol}/(\ell_P^4s^2)$, independent of $b$ (D.62).
+(Sanity check of the method: the same scaling argument reproduces the paper's $b$-independent $\mathcal J_n$.)
+
+\emph{Assembly.} As in (D.63)--(D.65), write $\delta A=(z/\mathcal J_Q)v+a_\perp$; then $z$ couples only to
+$\beta'$ and the pair integrates to $\mathcal J_Q$ (times $e$, from charge quantization, $b$-independent).
+In the replica ratio this occurs once in the numerator and $n$ times in the denominator, and the mode is
+removed from the heat kernel:
+\begin{equation}
+-\partial_n\Big[(1-n)\ln\mathcal J_Q\Big]_{n=1}=+\ln\frac b{\ell_P},\qquad
+-\partial_n\big[n-1\big]_{n=1}\ln\frac b{\ell_P}=-\ln\frac b{\ell_P}.
+\end{equation}
+\begin{claim}[Zero-mode correction vanishes]
+The charge zero mode shifts the coefficient of $\ln(b/\ell_P)$ by $(+1)+(-1)=0$ relative to the local
+heat-kernel value. The photon therefore contributes exactly the local coefficient,
+$\Delta C_{\rm local}=-\tfrac{26}{90}$, and $c_M=\tfrac{199}{90}$: Sen's value.
+\end{claim}
+\noindent This is Sen's general rule $(\beta_A-1)n_0$ with $\beta_A=\tfrac D2-1=1$ in $D=4$: gauge-field zero
+modes do not contribute in four dimensions. In the corner language of Section 3 it is the statement
+$z_0=-1$: the $\ell=0$ mode ends up counted like an ordinary mode.
+
+\subsection{What this does and does not establish}
+\textbf{Verdict: pass, conditionally.} Conditions:
+\begin{enumerate}
+\item The paper's zero-mode prescription (D.60)--(D.65) carries over to the Maxwell Hessian unchanged.
+We applied it; the paper does not state it for matter.
+\item The Coulomb mode is an admissible Hessian zero mode on the interior region $\mathcal D_n$ with the
+paper's caps (finite norm away from the singularity, compatible with the cap boundary conditions).
+\item The non-zero-mode photon determinant on $\mathcal D_n$ has the standard local heat-kernel coefficient,
+so that the corner term is $-\tfrac{30}{90}\cdot\tfrac{\chi(S)}2$ via (5.85)--(5.87). This is where the edge
+modes live in this language, and it is assumed, not derived from the null-cone state (Assumptions 1--2 of
+Section 2 are the canonical counterpart).
+\end{enumerate}
+\textbf{Correction to Section 3.} The ``Haar'' row there was assigned $C_{\rm edge}=+\tfrac23$ (total
+$+\tfrac{64}{90}$). In the path-integral bookkeeping above, dropping the Jacobian scaling instead gives a total
+of $-\tfrac{26}{90}-1$. The two bookkeepings agree on the passing case and disagree on the value of the
+failing alternative; that value should be regarded as undetermined. It no longer matters for the verdict,
+because the paper's rule selects the fixed-charge treatment.
+
 \section{Open points}
 \begin{itemize}
 \item Assumption 1: $\ell$-independent widths for the true state; corrections of the $-\psi(\ell+1)$ type would
