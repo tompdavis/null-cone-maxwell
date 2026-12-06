@@ -1,0 +1,213 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\usepackage[margin=1in]{geometry}
+\newtheorem{claim}{Claim}
+\newtheorem{assumption}{Assumption}
+\newcommand{\vr}{\varrho}
+\newcommand{\qb}{\bar q}
+\newcommand{\cA}{\mathscr{A}}
+\title{Maxwell field on intersecting null cones:\\ corner flux spectrum and the charge zero mode\\[4pt]
+\large Workstreams A and B of the Sen-coefficient test}
+\author{Working notes (Claude, for Tom)}
+\date{6 December 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status.} Everything here is our own derivation. The paper under test
+(Chandrasekaran, arXiv:2611.34924, cited as ``the paper'') treats vacuum gravity only.
+Assumptions are numbered and are the places where the result could fail.
+Units $\hbar=c=1$, Heaviside--Lorentz, $S_{\rm Max}=-\tfrac14\int F_{\mu\nu}F^{\mu\nu}\sqrt{-g}\,d^4x$.
+
+\section{Result}
+With one photon added as an internal $U(1)$ fibre, the corner (edge) contribution to Sen's
+coefficient $C_{\rm local}$ (the coefficient of $\ln a$, $a\propto b$) is
+\begin{equation}
+C_{\rm edge} \;=\; -\Big(\frac{\chi(S)}{6}-1\Big) + z_0 ,\qquad
+z_0=\begin{cases}-1 & \text{ultralocal measure on the corner phase (Assumption 3a)}\\
+\phantom{-}0 & \text{normalized Haar measure (Assumption 3b)}\end{cases}
+\label{eq:result}
+\end{equation}
+The first term ($\alpha'=1$) is derived (Claim 2) given Assumptions 1--2.
+Sen's value requires $C_{\rm edge}=-\chi(S)/6=-\tfrac13$, i.e.\ $z_0=-1$.
+So the test reduces to one binary question about the measure on a single compact zero mode.
+
+\section{Null-cone phase space (Workstream A)}
+\subsection{Geometry and gauge}
+Use the paper's null data: generators labelled by $y^A\in S$, parameter $v\in[\epsilon,1]$ along them,
+transverse metric $q_{AB}=\vr^2\,\qb_{AB}$ with $\det\qb=\det\mathring q$ (unit-determinant conformal
+metric), $\ell=\partial_v$, and $n$ the transverse null normal with $\ell\cdot n=-1$.
+Write $E\equiv F_{\mu\nu}n^\mu\ell^\nu$ (the ``radial'' electric field on the cone) and fix the gauge
+$A_v=0$ on the cone. Residual gauge transformations are $v$-independent: $\alpha=\alpha(y)$.
+
+\subsection{Symplectic potential}
+The presymplectic current of Maxwell theory is $\theta^\mu=-F^{\mu\nu}\delta A_\nu$. Pulled back to the
+cone $N$ (volume element $\sqrt q\,dv\,d^2y$, normal $\ell$),
+\begin{equation}
+\Theta_N=\int_N dv\,d^2y\,\sqrt q\,\big[q^{AB}\,\partial_vA_A\,\delta A_B + E\,\delta A_v\big]
+\;\overset{A_v=0}{=}\;\int_N dv\,d^2y\,\sqrt{\qb}\,\qb^{AB}\,\partial_vA_A\,\delta A_B .
+\label{eq:theta}
+\end{equation}
+\begin{claim}[Conformal decoupling]
+The radiative Maxwell symplectic structure on the cone depends on the geometry only through $\qb_{AB}$;
+it is independent of $\vr$.
+\end{claim}
+\begin{proof} $\sqrt q\,q^{AB}=\vr^2\sqrt{\qb}\cdot\vr^{-2}\qb^{AB}$ in two transverse dimensions.\end{proof}
+\noindent Consequences: (i) the photon's canonical pairs on the cone are defined on the same footing as
+the paper's shear pairs, and couple to the graviton only through $\qb$;
+(ii) $\vr$ feels the photon only through the Raychaudhuri source
+$T_{vv}=q^{AB}\partial_vA_A\partial_vA_B=\vr^{-2}\qb^{AB}\partial_vA_A\partial_vA_B\ge 0$,
+a sum of squares like the shear term (doc \S4).
+
+\subsection{Null Gauss constraint}
+The $v$-component of $\nabla_\mu F^{\mu\nu}=0$ on the cone, in $A_v=0$ gauge, is
+\begin{equation}
+\partial_v\big(\sqrt q\,E\big)=-\,\partial_A\big(\sqrt{\qb}\,\qb^{AB}\,\partial_vA_B\big)
+\label{eq:gauss}
+\end{equation}
+(overall sign fixed by the orientation of $n$; it does not affect variances).
+The right-hand side is again $\vr$-independent. Define the flux density per unit coordinate area
+$\Phi(v,y)\equiv\sqrt q\,E$. Integrating \eqref{eq:gauss} from the cap $v=\epsilon$ to the corner $v=1$:
+\begin{equation}
+\Phi_S(y)-\Phi_\epsilon(y)=-\,\partial_A\Big(\sqrt{\qb}\,\qb^{AB}\,\big[A_B(1,y)-A_B(\epsilon,y)\big]\Big)
++O(\partial_v\qb\cdot A).
+\label{eq:memory}
+\end{equation}
+This is the electromagnetic memory formula: the corner flux is the divergence of the net change of the
+transverse potential along the generator. It agrees with Riello--Schiavina, arXiv:2303.03531, eqs.~(4)--(9)
+(checked via summary only; see \texttt{notes/D-literature.md}).
+
+\subsection{Corner pair}
+Under a residual gauge transformation $\delta A_B=\partial_B\alpha(y)$, \eqref{eq:theta} and
+\eqref{eq:gauss} give
+\begin{equation}
+\Theta_N[\delta_\alpha]=\int d^2y\,\alpha(y)\,\big[\Phi_S(y)-\Phi_\epsilon(y)\big],
+\end{equation}
+so gauge transformations that do not vanish at the corner are not degenerate directions: the corner
+carries the canonical pair
+\begin{equation}
+\Omega_{\rm corner}=\oint_S d^2y\;\delta\alpha(y)\wedge\delta\Phi_S(y),\qquad \alpha\sim\alpha+2\pi/e .
+\end{equation}
+This matches the edge symplectic form $\int\delta\alpha\,\delta E_\perp$ of Ball--Law--Wong,
+arXiv:2403.14542, eq.~(1.3), derived there on a timelike stretched horizon.
+It is the $U(1)$ analogue of the paper's corner pair (boost angle $\gamma$, area$/8\pi G_N$), eq.~(3.41)--(3.43).
+Gluing two diamonds at $S$ integrates over the relative phase $\alpha$, which imposes continuity of $\Phi_S$.
+
+\subsection{Flux spectrum}
+On a round background ($\qb=\mathring q$) decompose
+$A_B=\sum_{\ell m}\big[a^{E}_{\ell m}(v)\,\partial_BY_{\ell m}+a^{B}_{\ell m}(v)\,\epsilon_B{}^{C}\partial_CY_{\ell m}\big]/\sqrt{\ell(\ell+1)}$
+with real orthonormal $Y_{\ell m}$ on the unit sphere. Then \eqref{eq:memory} gives, for $\ell\ge1$,
+\begin{equation}
+\Phi_{S,\ell m}-\Phi_{\epsilon,\ell m}=\sqrt{\ell(\ell+1)}\;\big[a^E_{\ell m}(1)-a^E_{\ell m}(\epsilon)\big],
+\qquad \Phi_{S,00}=\Phi_{\epsilon,00}.
+\label{eq:flm}
+\end{equation}
+Only the electric-parity polarization sources flux, and the $\ell=0$ mode (total charge $Q$) is conserved
+along the cone and is not determined by radiative data.
+
+\begin{assumption}[State] The photon's radiative modes are prepared as the paper prepares shear modes
+(\S4.4): Fourier modes $\cos(\pi n r/D)$ along generators, $0\le n\le N$, Gaussian with variance
+$(\Delta q_n)^2=c_\gamma/n$ for $n\ge1$, \emph{the same for all $\ell,m$}, and the cap data $\Phi_\epsilon$ is
+fixed. For gravitons $c=1/(2s)$; for photons the same normalization of \eqref{eq:theta} gives
+$c_\gamma=O(1)$ (no factor of $G_N$).\end{assumption}
+
+\begin{claim}[$\alpha'=1$] Under Assumption 1, for all $\ell\ge 1$,
+\begin{equation}
+v_\ell\equiv\mathrm{Var}(\Phi_{S,\ell m})=\ell(\ell+1)\,c_\gamma\,\Lambda_N,\qquad
+\Lambda_N=\sum_{n=1}^{N}\frac{(1-(-1)^n)^2}{n}=2\ln N+2(\gamma_E+\ln2)+O(N^{-1}),
+\end{equation}
+with $\Lambda_N$ independent of $\ell$, $m$ and $b$.\end{claim}
+\begin{proof} $a^E_{\ell m}(1)-a^E_{\ell m}(\epsilon)=\sum_n q_{n\ell m}[\cos 0-\cos\pi n]$ up to the
+labelling of endpoints; the $q_{n\ell m}$ are independent with $\ell$-independent variance.
+The sum was checked numerically ($N=10^4$: $20.9614064$ both sides).\end{proof}
+\noindent\emph{Remarks.} (a) The logarithm is the null-cone counterpart of the $\ln\varepsilon^{-1}$ in the
+Donnelly--Wall weight $I=\sum_n\beta E_n^2/(2\lambda_n\ln\varepsilon^{-1})$ (arXiv:1506.05792, eq.~72),
+which also has variance $\propto\lambda_n$.
+(b) In the \emph{static} Minkowski vacuum on a sphere the exact result is
+$b^4v_\ell=\frac{\ell(\ell+1)}{2\pi}[\ln(b/\delta)+\ln2-\gamma_E/2-\psi(\ell+1)]$ for $\ell\ll b/\delta$
+(\texttt{checks/C-numerics}): the same $\ell(\ell+1)$ with an $\ell$-dependent correction $-\psi(\ell+1)$.
+That correction is absent in the paper-like state because its widths are $\ell$-independent by construction.
+Whether the true interacting state keeps this property is not established.
+
+\subsection{From variances to the logarithm}
+The corner sum over flux sectors gives the Shannon entropy
+$S_{\rm edge}=\tfrac12\ln\det{}'(2\pi e\,v/q^2)$ (doc \S9, step 2). A number is only defined once the
+measure on modes is fixed.
+\begin{assumption}[Covariant measure] Corner modes are normalized with respect to the physical area in
+cutoff units, $\int_S d^2y\sqrt q\,\varepsilon^{-2}$, the corner analogue of the ultralocal measure Sen uses
+and of the paper's Liouville measure with corner pairs (its App.~D.1); mode sums are regulated covariantly
+(heat kernel / zeta function of $\varepsilon^2\Delta_S$).\end{assumption}
+\noindent The flux per physical area is $\sigma=\Phi/b^2$; its orthonormal components in the physical
+measure are $\sigma_{\ell m}=\Phi_{\ell m}/b$. Hence in cutoff units
+\begin{equation}
+\mathrm{Var}(\sigma_{\ell m})=c_\gamma\Lambda_N\;\varepsilon^2\frac{\ell(\ell+1)}{b^2}
+= c_\gamma\Lambda_N\cdot\mathrm{spec}\big(\varepsilon^2\Delta_S\big),
+\end{equation}
+and
+\begin{equation}
+S_{\rm edge}\supset\tfrac12\ln\det{}'(\varepsilon^2\Delta_S)=-\zeta_{\Delta_S}(0)\,\ln\frac b\varepsilon+\dots,
+\qquad \zeta_{\Delta_S}(0)=\frac{\chi(S)}6-1 .
+\end{equation}
+For the sphere this is $+\tfrac23\ln(b/\varepsilon)$.
+
+\medskip\noindent\textbf{Caveat from the numerics (important).} A brute-force sum
+$\tfrac12\sum_{\ell\le L}(2\ell+1)\ln v_\ell$ with $L=b/\varepsilon$ does \emph{not} have a
+regulator-independent $\ln b$ coefficient: a hard cutoff gives $2/3$, a Gaussian cutoff $4/3$, and radial
+smearing $\delta\propto b$ gives large negative values (\texttt{checks/C-numerics/README.md}).
+The edge/bulk split of the logarithm is scheme dependent; only the total (edge + bulk) is universal, and the
+comparison with Sen is meaningful only in the covariant scheme of Assumption 2, which is the scheme in which
+his $-26/90$ is computed.
+
+\section{The charge zero mode (Workstream B)}
+By \eqref{eq:flm} the pair $(\alpha_0,Q)$, $\alpha_0=$ constant phase on $S$, $Q=\oint\Phi_S\in e\,\mathbb Z$,
+decouples from radiative data. Sen's ensemble has $Q=0$ fixed (and in $D=4$ the fixed-charge and
+fixed-potential ensembles have the same logarithm: his term $-\tfrac12(D-4)n_V$, from the integral over
+chemical potentials, vanishes).
+
+In the replica gluing of $n$ copies around $S$ there are $n$ relative phases $\alpha_{0,i}$ with one
+constraint $\sum_i\alpha_{0,i}=0$ (the analogue of $R_n\cdots R_1=\mathbf 1$ in the paper's (5.89)), versus
+none when the copies are closed separately. With a measure $d\mu(\alpha_0)$ of total volume $V_0$,
+\begin{equation}
+\frac{Z_n}{Z_1^n}\supset V_0^{\,n-1}\quad\Longrightarrow\quad
+S\supset-\partial_n\ln V_0^{\,n-1}\big|_{n=1}=-\ln V_0 .
+\end{equation}
+\begin{itemize}
+\item[\textbf{3a.}] \emph{Ultralocal measure}: $d\mu=\mu\sqrt{{\rm Area}(S)}\,d\alpha_0$, so
+$V_0=(2\pi/e)\,\mu\,b\sqrt{4\pi}$ and $S\supset-\ln b$: $z_0=-1$. This is how Ball--Law--Wong obtain the
+prefactor $q/(2\pi\mu\sqrt V)$ in their eq.~(3.13) and the sphere value $-\tfrac13$ (their eq.~4.15; $+\tfrac23$
+without the zero mode, eq.~4.14), and it is the same mechanism by which the paper's area zero mode
+contributes $-1$ through the Jacobian $\mathcal J_n$ and $k_{n,\perp}=k_n-1$ in (5.91)--(5.93).
+\item[\textbf{3b.}] \emph{Normalized Haar measure}: $V_0=1$, $z_0=0$. This is what the paper uses for the
+$SO(3)$ corner frames in (5.89).
+\end{itemize}
+With 3a: $C_{\rm edge}=\tfrac23-1=-\tfrac13$, total photon contribution $\tfrac4{90}-\tfrac{30}{90}=-\tfrac{26}{90}$:
+\textbf{agrees with Sen}; $c_M=199/90$.
+With 3b: $C_{\rm edge}=+\tfrac23$, total $+\tfrac{64}{90}$: \textbf{disagrees with Sen by exactly $1$}, i.e.\ by one
+zero mode; $c_M=122/45$.
+
+\section{What decides between 3a and 3b}
+The measure on $\alpha_0$ is not a free choice: it is the Liouville measure of $\Omega_{\rm corner}$ restricted
+to the zero mode, together with the normalization of the conjugate sum over $Q\in e\mathbb Z$.
+Two things would settle it:
+\begin{enumerate}
+\item Redo the paper's App.~D.1 (reduced measure including corner pairs) for the pair $(\alpha,\Phi_S)$ and read
+off the $b$-dependence of the zero-mode factor.
+\item Understand why Haar measure is right for $SO(3)$ in (5.89). There the conjugate variable (angular
+momentum) is summed over all spins, and Sen's rotational zero modes enter through the choice of ensemble
+($-\tfrac12(D-2)N_C$ etc.), not through $C_{\rm local}$. For $U(1)$ the conjugate $Q$ is \emph{fixed}, which is
+the natural reason for a different treatment: fixing $Q$ sharply leaves $\alpha_0$ completely
+undetermined, and the density of states per unit $Q$ carries the Jacobian.
+\end{enumerate}
+Our expectation is 3a (it is what the canonical stretched-horizon computation of Ball--Law--Wong gives, and
+it mirrors the paper's own treatment of the area mode), but this is an expectation, not a derivation.
+
+\section{Open points}
+\begin{itemize}
+\item Assumption 1: $\ell$-independent widths for the true state; corrections of the $-\psi(\ell+1)$ type would
+shift $\alpha'$ only through a multiplicative-anomaly term that must be checked in the covariant scheme.
+\item The $O(\partial_v\qb\cdot A)$ graviton--photon mixing in \eqref{eq:memory} (two-loop).
+\item Flux quantization: Gaussian treatment requires $v_\ell\gg e^2$ per cell; fails only near the cutoff.
+\item Schwarzschild is not a product geometry; Donnelly--Wall and Ball--Law--Wong compute only product or
+maximally symmetric cases. That the edge term is $-\chi(S)/6$ on the horizon is our inference from the
+paper's (5.85)--(5.87) applied to the vector heat kernel.
+\end{itemize}
+\end{document}

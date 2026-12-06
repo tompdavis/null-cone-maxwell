@@ -1,0 +1,12 @@
+delta/b=0.1 l=  1  exact 7.705191e-01  factorized 7.190791e-01  ratio 0.9332
+delta/b=0.1 l=  3  exact 3.076604e+00  factorized 2.607778e+00  ratio 0.8476
+delta/b=0.1 l= 10  exact 1.328369e+01  factorized 4.246986e+00  ratio 0.3197
+delta/b=0.1 l= 30  exact 4.330860e+01  factorized 4.770374e-03  ratio 0.0001
+delta/b=0.1 l=100  exact 1.458220e+02  factorized 8.124244e-35  ratio 0.0000
+delta/b=0.1 l=300  exact 4.369449e+02  factorized 4.885736e-213  ratio 0.0000
+delta/b=0.01 l=  1  exact 1.460983e+00  factorized 1.459910e+00  ratio 0.9993
+delta/b=0.01 l=  3  exact 7.176824e+00  factorized 7.164485e+00  ratio 0.9983
+delta/b=0.01 l= 10  exact 4.681259e+01  factorized 4.627770e+01  ratio 0.9886
+delta/b=0.01 l= 30  exact 2.471267e+02  factorized 2.250791e+02  ratio 0.9108
+delta/b=0.01 l=100  exact 1.220559e+03  factorized 4.443732e+02  ratio 0.3641
+delta/b=0.01 l=300  exact 4.134444e+03  factorized 4.960975e-01  ratio 0.0001

@@ -1,0 +1,162 @@
+
+=== kappa = 0.1 ===
+l>=300: C=0.3746302107 D=-24.24213996 E=2437 F=-5.241e+05 maxres=8.9e-14 | with odd powers: coef(1/s)=5.11e-11 coef(1/s^3)=1.85e-04 D=-24.242140
+l>=600: C=0.3746302107 D=-24.24213998 E=2437 F=-5.257e+05 maxres=2.5e-15 | with odd powers: coef(1/s)=1.37e-11 coef(1/s^3)=5.27e-05 D=-24.242140
+leading-order guess D ~ -1/(4 kappa^2) = -25.000000
+PREDICTED c_hard = 5/24 + D = -24.033807 ; c_smooth = 29/24 + D = -23.033807
+  hard   b in [   20, 2000] +0 inverse powers: c = -20.43832   (b^2logb -1.499991, blogb -2.97521) rms 3.8e-02
+  hard   b in [   20, 2000] +1 inverse powers: c = -25.75277   (b^2logb -1.500002, blogb -3.00660) rms 2.7e-03
+  hard   b in [   20, 2000] +2 inverse powers: c = -24.75177   (b^2logb -1.500001, blogb -3.00238) rms 7.8e-04
+  hard   b in [   20, 2000] +3 inverse powers: c = -24.07400   (b^2logb -1.500000, blogb -3.00014) rms 5.2e-05
+  hard   b in [   50, 2000] +0 inverse powers: c = -22.32439   (b^2logb -1.499997, blogb -2.99094) rms 6.4e-03
+  hard   b in [   50, 2000] +1 inverse powers: c = -24.92428   (b^2logb -1.500001, blogb -3.00272) rms 5.3e-04
+  hard   b in [   50, 2000] +2 inverse powers: c = -24.15697   (b^2logb -1.500000, blogb -3.00031) rms 3.4e-05
+  hard   b in [   50, 2000] +3 inverse powers: c = -24.01910   (b^2logb -1.500000, blogb -2.99997) rms 9.8e-07
+  hard   b in [  100, 2000] +0 inverse powers: c = -23.05613   (b^2logb -1.499999, blogb -2.99595) rms 1.2e-03
+  hard   b in [  100, 2000] +1 inverse powers: c = -24.49150   (b^2logb -1.500000, blogb -3.00111) rms 8.1e-05
+  hard   b in [  100, 2000] +2 inverse powers: c = -24.06223   (b^2logb -1.500000, blogb -3.00006) rms 1.7e-06
+  hard   b in [  100, 2000] +3 inverse powers: c = -24.02957   (b^2logb -1.500000, blogb -2.99999) rms 6.6e-08
+  hard   b in [  200, 2000] +0 inverse powers: c = -23.45455   (b^2logb -1.500000, blogb -2.99818) rms 1.6e-04
+  hard   b in [  200, 2000] +1 inverse powers: c = -24.25925   (b^2logb -1.500000, blogb -3.00042) rms 7.4e-06
+  hard   b in [  200, 2000] +2 inverse powers: c = -24.04059   (b^2logb -1.500000, blogb -3.00001) rms 5.9e-08
+  hard   b in [  200, 2000] +3 inverse powers: c = -24.03294   (b^2logb -1.500000, blogb -3.00000) rms 1.5e-08
+  hard   b in [  500, 2000] +0 inverse powers: c = -23.72579   (b^2logb -1.500000, blogb -2.99936) rms 4.3e-06
+  hard   b in [  500, 2000] +1 inverse powers: c = -24.12135   (b^2logb -1.500000, blogb -3.00011) rms 9.6e-08
+  hard   b in [  500, 2000] +2 inverse powers: c = -24.03400   (b^2logb -1.500000, blogb -3.00000) rms 2.8e-08
+  hard   b in [  500, 2000] +3 inverse powers: c = -24.03782   (b^2logb -1.500000, blogb -3.00000) rms 1.1e-08
+  hard   b in [  200,13000] +0 inverse powers: c = -23.85561   (b^2logb -1.500000, blogb -2.99985) rms 9.8e-04
+  hard   b in [  200,13000] +1 inverse powers: c = -24.07667   (b^2logb -1.500000, blogb -3.00002) rms 6.1e-05
+  hard   b in [  200,13000] +2 inverse powers: c = -24.03441   (b^2logb -1.500000, blogb -3.00000) rms 1.1e-06
+  hard   b in [  200,13000] +3 inverse powers: c = -24.03378   (b^2logb -1.500000, blogb -3.00000) rms 4.5e-07
+  smooth b in [   20, 2000] +0 inverse powers: c = -14.89678   (b^2logb -1.499973, blogb -1.26418) rms 1.1e-01
+  smooth b in [   20, 2000] +1 inverse powers: c = -23.68454   (b^2logb -1.499999, blogb -1.32913) rms 4.6e-03
+  smooth b in [   20, 2000] +2 inverse powers: c = -24.77679   (b^2logb -1.500001, blogb -1.33466) rms 1.1e-03
+  smooth b in [   20, 2000] +3 inverse powers: c = -24.19852   (b^2logb -1.500001, blogb -1.33241) rms 4.2e-04
+  smooth b in [   50, 2000] +0 inverse powers: c = -18.62793   (b^2logb -1.499991, blogb -1.30306) rms 2.0e-02
+  smooth b in [   50, 2000] +1 inverse powers: c = -24.23430   (b^2logb -1.500001, blogb -1.33244) rms 3.2e-04
+  smooth b in [   50, 2000] +2 inverse powers: c = -23.96078   (b^2logb -1.500000, blogb -1.33147) rms 1.7e-04
+  smooth b in [   50, 2000] +3 inverse powers: c = -23.46920   (b^2logb -1.500000, blogb -1.33015) rms 2.9e-05
+  smooth b in [  100, 2000] +0 inverse powers: c = -20.47646   (b^2logb -1.499997, blogb -1.31764) rms 3.9e-03
+  smooth b in [  100, 2000] +1 inverse powers: c = -23.98199   (b^2logb -1.500000, blogb -1.33142) rms 1.2e-04
+  smooth b in [  100, 2000] +2 inverse powers: c = -23.50944   (b^2logb -1.500000, blogb -1.33017) rms 1.9e-05
+  smooth b in [  100, 2000] +3 inverse powers: c = -23.22492   (b^2logb -1.500000, blogb -1.32960) rms 2.1e-06
+  smooth b in [  200, 2000] +0 inverse powers: c = -21.58651   (b^2logb -1.499999, blogb -1.32440) rms 4.8e-04
+  smooth b in [  200, 2000] +1 inverse powers: c = -23.65446   (b^2logb -1.500000, blogb -1.33040) rms 1.5e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -23.26124   (b^2logb -1.500000, blogb -1.32963) rms 1.2e-06
+  smooth b in [  200, 2000] +3 inverse powers: c = -23.11756   (b^2logb -1.500000, blogb -1.32942) rms 8.9e-08
+  smooth b in [  500, 2000] +0 inverse powers: c = -22.32438   (b^2logb -1.500000, blogb -1.32771) rms 1.3e-05
+  smooth b in [  500, 2000] +1 inverse powers: c = -23.35807   (b^2logb -1.500000, blogb -1.32972) rms 3.0e-07
+  smooth b in [  500, 2000] +2 inverse powers: c = -23.12207   (b^2logb -1.500000, blogb -1.32942) rms 1.1e-08
+  smooth b in [  500, 2000] +3 inverse powers: c = -23.06145   (b^2logb -1.500000, blogb -1.32936) rms 1.9e-08
+  smooth b in [  200, 2000] +0 inverse powers: c = -21.58651   (b^2logb -1.499999, blogb -1.32440) rms 4.8e-04
+  smooth b in [  200, 2000] +1 inverse powers: c = -23.65446   (b^2logb -1.500000, blogb -1.33040) rms 1.5e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -23.26124   (b^2logb -1.500000, blogb -1.32963) rms 1.2e-06
+  smooth b in [  200, 2000] +3 inverse powers: c = -23.11756   (b^2logb -1.500000, blogb -1.32942) rms 8.9e-08
+
+=== kappa = 0.05 ===
+l>=600: C=1.0446155968 D=-99.24810348 E=3.975e+04 F=-3.325e+07 maxres=8.4e-14 | with odd powers: coef(1/s)=1.63e-10 coef(1/s^3)=1.70e-03 D=-99.248104
+l>=1200: C=1.0446155968 D=-99.24810356 E=3.975e+04 F=-3.335e+07 maxres=4.7e-15 | with odd powers: coef(1/s)=3.03e-11 coef(1/s^3)=4.84e-04 D=-99.248104
+leading-order guess D ~ -1/(4 kappa^2) = -100.000000
+PREDICTED c_hard = 5/24 + D = -99.039770 ; c_smooth = 29/24 + D = -98.039770
+  hard   b in [   20, 2000] +0 inverse powers: c = -63.77939   (b^2logb -1.499913, blogb -2.75693) rms 3.3e-01
+  hard   b in [   20, 2000] +1 inverse powers: c = -110.42607   (b^2logb -1.500007, blogb -3.03247) rms 1.3e-02
+  hard   b in [   20, 2000] +2 inverse powers: c = -113.37280   (b^2logb -1.500011, blogb -3.04487) rms 1.1e-02
+  hard   b in [   20, 2000] +3 inverse powers: c = -104.56316   (b^2logb -1.500003, blogb -3.01565) rms 3.0e-03
+  hard   b in [   50, 2000] +0 inverse powers: c = -81.11178   (b^2logb -1.499969, blogb -2.90071) rms 7.1e-02
+  hard   b in [   50, 2000] +1 inverse powers: c = -109.94864   (b^2logb -1.500007, blogb -3.03142) rms 4.7e-03
+  hard   b in [   50, 2000] +2 inverse powers: c = -103.31211   (b^2logb -1.500002, blogb -3.01054) rms 1.0e-03
+  hard   b in [   50, 2000] +3 inverse powers: c = -99.01950   (b^2logb -1.500000, blogb -3.00010) rms 3.8e-05
+  hard   b in [  100, 2000] +0 inverse powers: c = -89.31563   (b^2logb -1.499988, blogb -2.95680) rms 1.4e-02
+  hard   b in [  100, 2000] +1 inverse powers: c = -105.74224   (b^2logb -1.500003, blogb -3.01592) rms 1.1e-03
+  hard   b in [  100, 2000] +2 inverse powers: c = -100.15576   (b^2logb -1.500000, blogb -3.00217) rms 6.9e-05
+  hard   b in [  100, 2000] +3 inverse powers: c = -98.87073   (b^2logb -1.500000, blogb -2.99976) rms 1.9e-06
+  hard   b in [  200, 2000] +0 inverse powers: c = -93.84801   (b^2logb -1.499996, blogb -2.98224) rms 1.7e-03
+  hard   b in [  200, 2000] +1 inverse powers: c = -102.58167   (b^2logb -1.500001, blogb -3.00657) rms 1.1e-04
+  hard   b in [  200, 2000] +2 inverse powers: c = -99.29668   (b^2logb -1.500000, blogb -3.00038) rms 2.3e-06
+  hard   b in [  200, 2000] +3 inverse powers: c = -98.98739   (b^2logb -1.500000, blogb -2.99994) rms 8.7e-08
+  hard   b in [  500, 2000] +0 inverse powers: c = -96.69129   (b^2logb -1.499999, blogb -2.99461) rms 4.1e-05
+  hard   b in [  500, 2000] +1 inverse powers: c = -100.45877   (b^2logb -1.500000, blogb -3.00181) rms 1.5e-06
+  hard   b in [  500, 2000] +2 inverse powers: c = -99.07808   (b^2logb -1.500000, blogb -3.00004) rms 1.4e-08
+  hard   b in [  500, 2000] +3 inverse powers: c = -99.02102   (b^2logb -1.500000, blogb -2.99998) rms 5.8e-09
+  hard   b in [  200,13000] +0 inverse powers: c = -97.76268   (b^2logb -1.500000, blogb -2.99881) rms 8.8e-03
+  hard   b in [  200,13000] +1 inverse powers: c = -99.73214   (b^2logb -1.500000, blogb -3.00039) rms 9.7e-04
+  hard   b in [  200,13000] +2 inverse powers: c = -99.05894   (b^2logb -1.500000, blogb -3.00001) rms 1.3e-05
+  hard   b in [  200,13000] +3 inverse powers: c = -99.03655   (b^2logb -1.500000, blogb -3.00000) rms 1.2e-06
+  smooth b in [   20, 2000] +0 inverse powers: c = -35.80719   (b^2logb -1.499818, blogb -0.86746) rms 6.2e-01
+  smooth b in [   20, 2000] +1 inverse powers: c = -86.23779   (b^2logb -1.499968, blogb -1.24015) rms 8.7e-02
+  smooth b in [   20, 2000] +2 inverse powers: c = -107.33538   (b^2logb -1.500003, blogb -1.34704) rms 5.5e-03
+  smooth b in [   20, 2000] +3 inverse powers: c = -110.19699   (b^2logb -1.500006, blogb -1.35816) rms 2.5e-03
+  smooth b in [   50, 2000] +0 inverse powers: c = -58.55915   (b^2logb -1.499925, blogb -1.10258) rms 1.6e-01
+  smooth b in [   50, 2000] +1 inverse powers: c = -101.54090   (b^2logb -1.499998, blogb -1.32781) rms 6.1e-03
+  smooth b in [   50, 2000] +2 inverse powers: c = -107.64698   (b^2logb -1.500004, blogb -1.34948) rms 1.1e-03
+  smooth b in [   50, 2000] +3 inverse powers: c = -104.50703   (b^2logb -1.500002, blogb -1.34101) rms 3.7e-04
+  smooth b in [  100, 2000] +0 inverse powers: c = -73.16173   (b^2logb -1.499969, blogb -1.21729) rms 3.5e-02
+  smooth b in [  100, 2000] +1 inverse powers: c = -104.46704   (b^2logb -1.500002, blogb -1.34039) rms 2.2e-04
+  smooth b in [  100, 2000] +2 inverse powers: c = -104.19133   (b^2logb -1.500002, blogb -1.33966) rms 2.1e-04
+  smooth b in [  100, 2000] +3 inverse powers: c = -101.16539   (b^2logb -1.500001, blogb -1.33360) rms 3.4e-05
+  smooth b in [  200, 2000] +0 inverse powers: c = -83.32413   (b^2logb -1.499989, blogb -1.27899) rms 4.7e-03
+  smooth b in [  200, 2000] +1 inverse powers: c = -103.66682   (b^2logb -1.500001, blogb -1.33805) rms 9.1e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -101.34419   (b^2logb -1.500001, blogb -1.33353) rms 1.6e-05
+  smooth b in [  200, 2000] +3 inverse powers: c = -99.44154   (b^2logb -1.500000, blogb -1.33073) rms 1.5e-06
+  smooth b in [  500, 2000] +0 inverse powers: c = -90.74579   (b^2logb -1.499997, blogb -1.31229) rms 1.4e-04
+  smooth b in [  500, 2000] +1 inverse powers: c = -101.55274   (b^2logb -1.500000, blogb -1.33329) rms 2.8e-06
+  smooth b in [  500, 2000] +2 inverse powers: c = -99.41770   (b^2logb -1.500000, blogb -1.33052) rms 1.4e-07
+  smooth b in [  500, 2000] +3 inverse powers: c = -98.54969   (b^2logb -1.500000, blogb -1.32967) rms 1.5e-08
+  smooth b in [  200, 2000] +0 inverse powers: c = -83.32413   (b^2logb -1.499989, blogb -1.27899) rms 4.7e-03
+  smooth b in [  200, 2000] +1 inverse powers: c = -103.66682   (b^2logb -1.500001, blogb -1.33805) rms 9.1e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -101.34419   (b^2logb -1.500001, blogb -1.33353) rms 1.6e-05
+  smooth b in [  200, 2000] +3 inverse powers: c = -99.44154   (b^2logb -1.500000, blogb -1.33073) rms 1.5e-06
+
+=== kappa = 0.03 ===
+l>=1000: C=1.5506040811 D=-277.02709974 E=3.079e+05 F=-7.111e+08 maxres=7.8e-14 | with odd powers: coef(1/s)=4.90e-10 coef(1/s^3)=1.03e-02 D=-277.027103
+l>=2000: C=1.5506040811 D=-277.02710000 E=3.079e+05 F=-7.138e+08 maxres=3.8e-15 | with odd powers: coef(1/s)=3.56e-11 coef(1/s^3)=8.29e-04 D=-277.027100
+leading-order guess D ~ -1/(4 kappa^2) = -277.777778
+PREDICTED c_hard = 5/24 + D = -276.818767 ; c_smooth = 29/24 + D = -275.818767
+  hard   b in [   20, 2000] +0 inverse powers: c = -104.33264   (b^2logb -1.499607, blogb -1.86772) rms 1.3e+00
+  hard   b in [   20, 2000] +1 inverse powers: c = -278.30165   (b^2logb -1.499957, blogb -2.89532) rms 1.9e-01
+  hard   b in [   20, 2000] +2 inverse powers: c = -350.93671   (b^2logb -1.500043, blogb -3.20116) rms 2.4e-02
+  hard   b in [   20, 2000] +3 inverse powers: c = -340.60491   (b^2logb -1.500035, blogb -3.16689) rms 2.1e-02
+  hard   b in [   50, 2000] +0 inverse powers: c = -172.36339   (b^2logb -1.499823, blogb -2.42831) rms 3.7e-01
+  hard   b in [   50, 2000] +1 inverse powers: c = -322.63843   (b^2logb -1.500021, blogb -3.10945) rms 8.3e-03
+  hard   b in [   50, 2000] +2 inverse powers: c = -321.33503   (b^2logb -1.500020, blogb -3.10535) rms 8.3e-03
+  hard   b in [   50, 2000] +3 inverse powers: c = -287.90084   (b^2logb -1.500004, blogb -3.02401) rms 1.4e-03
+  hard   b in [  100, 2000] +0 inverse powers: c = -216.29758   (b^2logb -1.499926, blogb -2.72771) rms 8.4e-02
+  hard   b in [  100, 2000] +1 inverse powers: c = -316.99758   (b^2logb -1.500017, blogb -3.09015) rms 4.6e-03
+  hard   b in [  100, 2000] +2 inverse powers: c = -292.97682   (b^2logb -1.500005, blogb -3.03104) rms 8.9e-04
+  hard   b in [  100, 2000] +3 inverse powers: c = -276.29773   (b^2logb -1.500000, blogb -2.99965) rms 2.2e-05
+  hard   b in [  200, 2000] +0 inverse powers: c = -244.56625   (b^2logb -1.499974, blogb -2.88615) rms 1.1e-02
+  hard   b in [  200, 2000] +1 inverse powers: c = -301.57612   (b^2logb -1.500007, blogb -3.04496) rms 7.0e-04
+  hard   b in [  200, 2000] +2 inverse powers: c = -281.06048   (b^2logb -1.500001, blogb -3.00631) rms 3.7e-05
+  hard   b in [  200, 2000] +3 inverse powers: c = -276.06084   (b^2logb -1.500000, blogb -2.99917) rms 9.4e-07
+  hard   b in [  500, 2000] +0 inverse powers: c = -263.15908   (b^2logb -1.499994, blogb -2.96700) rms 2.7e-04
+  hard   b in [  500, 2000] +1 inverse powers: c = -287.47691   (b^2logb -1.500002, blogb -3.01348) rms 1.1e-05
+  hard   b in [  500, 2000] +2 inverse powers: c = -277.44896   (b^2logb -1.500000, blogb -3.00064) rms 1.1e-07
+  hard   b in [  500, 2000] +3 inverse powers: c = -276.66147   (b^2logb -1.500000, blogb -2.99988) rms 1.0e-08
+  hard   b in [  200,13000] +0 inverse powers: c = -269.69772   (b^2logb -1.500000, blogb -2.99301) rms 5.5e-02
+  hard   b in [  200,13000] +1 inverse powers: c = -281.98490   (b^2logb -1.500000, blogb -3.00289) rms 7.0e-03
+  hard   b in [  200,13000] +2 inverse powers: c = -277.12977   (b^2logb -1.500000, blogb -3.00014) rms 2.1e-04
+  hard   b in [  200,13000] +3 inverse powers: c = -276.75533   (b^2logb -1.500000, blogb -2.99998) rms 1.4e-05
+  smooth b in [   20, 2000] +0 inverse powers: c = -33.30814   (b^2logb -1.499397, blogb 0.28666) rms 1.7e+00
+  smooth b in [   20, 2000] +1 inverse powers: c = -166.04056   (b^2logb -1.499790, blogb -0.69425) rms 4.3e-01
+  smooth b in [   20, 2000] +2 inverse powers: c = -268.32422   (b^2logb -1.499959, blogb -1.21246) rms 7.8e-02
+  smooth b in [   20, 2000] +3 inverse powers: c = -313.87579   (b^2logb -1.500009, blogb -1.38955) rms 8.3e-03
+  smooth b in [   50, 2000] +0 inverse powers: c = -97.11507   (b^2logb -1.499690, blogb -0.36694) rms 5.6e-01
+  smooth b in [   50, 2000] +1 inverse powers: c = -251.14417   (b^2logb -1.499954, blogb -1.17408) rms 5.8e-02
+  smooth b in [   50, 2000] +2 inverse powers: c = -310.46273   (b^2logb -1.500008, blogb -1.38451) rms 1.8e-03
+  smooth b in [   50, 2000] +3 inverse powers: c = -313.49916   (b^2logb -1.500010, blogb -1.39270) rms 1.5e-03
+  smooth b in [  100, 2000] +0 inverse powers: c = -151.30845   (b^2logb -1.499852, blogb -0.79075) rms 1.5e-01
+  smooth b in [  100, 2000] +1 inverse powers: c = -286.02730   (b^2logb -1.499995, blogb -1.32053) rms 5.4e-03
+  smooth b in [  100, 2000] +2 inverse powers: c = -308.13038   (b^2logb -1.500007, blogb -1.37909) rms 7.1e-04
+  smooth b in [  100, 2000] +3 inverse powers: c = -298.05012   (b^2logb -1.500004, blogb -1.35887) rms 2.1e-04
+  smooth b in [  200, 2000] +0 inverse powers: c = -196.51419   (b^2logb -1.499941, blogb -1.06431) rms 2.3e-02
+  smooth b in [  200, 2000] +1 inverse powers: c = -296.31731   (b^2logb -1.500003, blogb -1.35403) rms 8.5e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -296.72343   (b^2logb -1.500003, blogb -1.35482) rms 8.4e-05
+  smooth b in [  200, 2000] +3 inverse powers: c = -286.65280   (b^2logb -1.500001, blogb -1.34005) rms 1.1e-05
+  smooth b in [  500, 2000] +0 inverse powers: c = -234.24663   (b^2logb -1.499984, blogb -1.23300) rms 7.6e-04
+  smooth b in [  500, 2000] +1 inverse powers: c = -292.99530   (b^2logb -1.500002, blogb -1.34719) rms 9.6e-06
+  smooth b in [  500, 2000] +2 inverse powers: c = -285.57180   (b^2logb -1.500001, blogb -1.33755) rms 9.4e-07
+  smooth b in [  500, 2000] +3 inverse powers: c = -279.89990   (b^2logb -1.500000, blogb -1.33202) rms 5.4e-08
+  smooth b in [  200, 2000] +0 inverse powers: c = -196.51419   (b^2logb -1.499941, blogb -1.06431) rms 2.3e-02
+  smooth b in [  200, 2000] +1 inverse powers: c = -296.31731   (b^2logb -1.500003, blogb -1.35403) rms 8.5e-05
+  smooth b in [  200, 2000] +2 inverse powers: c = -296.72343   (b^2logb -1.500003, blogb -1.35482) rms 8.4e-05
+  smooth b in [  200, 2000] +3 inverse powers: c = -286.65280   (b^2logb -1.500001, blogb -1.34005) rms 1.1e-05

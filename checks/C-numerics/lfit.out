@@ -1,0 +1,67 @@
+
+delta = eps = 1, b = 100  (delta/b = 0.01)
+  v_l/(l(l+1)) ratio  l=1 : l=100 = 6.0447  (pure l(l+1) would give 1)
+  l=    1  b^4 v_l/(l(l+1)) = 0.730491   exact/small-l law = 1.000630   exact/uniform = 0.996754   alpha_eff = 0.8951
+  l=    2  b^4 v_l/(l(l+1)) = 0.650989   exact/small-l law = 1.000821   exact/uniform = 0.998921   alpha_eff = 0.8844
+  l=    5  b^4 v_l/(l(l+1)) = 0.526837   exact/small-l law = 1.002006   exact/uniform = 1.000076   alpha_eff = 0.8517
+  l=   10  b^4 v_l/(l(l+1)) = 0.425569   exact/small-l law = 1.006009   exact/uniform = 1.000328   alpha_eff = 0.8179
+  l=   30  b^4 v_l/(l(l+1)) = 0.265728   exact/small-l law = 1.048795   exact/uniform = 1.000390   alpha_eff = 0.7340
+  l=  100  b^4 v_l/(l(l+1)) = 0.120847   exact/small-l law = 1.900416   exact/uniform = 1.000340   alpha_eff = 0.6035
+  l=  300  b^4 v_l/(l(l+1)) = 0.045786   exact/small-l law = -0.413488   exact/uniform = 1.000308   alpha_eff = 0.5230
+  fit l<=10: v_l b^4/(l(l+1)) = A - B psi(l+1): A=0.79689 B=0.15810 (theory A=0.79732, B=1/2pi=0.15915), max rel res 1.2e-03
+
+delta = eps = 1, b = 1000  (delta/b = 0.001)
+  v_l/(l(l+1)) ratio  l=1 : l=1000 = 9.0443  (pure l(l+1) would give 1)
+  l=    1  b^4 v_l/(l(l+1)) = 1.096507   exact/small-l law = 1.000007   exact/uniform = 0.997498   alpha_eff = 0.9314
+  l=    2  b^4 v_l/(l(l+1)) = 1.016931   exact/small-l law = 1.000008   exact/uniform = 0.998990   alpha_eff = 0.9261
+  l=    5  b^4 v_l/(l(l+1)) = 0.892269   exact/small-l law = 1.000020   exact/uniform = 0.999761   alpha_eff = 0.9118
+  l=   10  b^4 v_l/(l(l+1)) = 0.789542   exact/small-l law = 1.000060   exact/uniform = 0.999929   alpha_eff = 0.8996
+  l=   30  b^4 v_l/(l(l+1)) = 0.620124   exact/small-l law = 1.000470   exact/uniform = 0.999994   alpha_eff = 0.8721
+  l=  100  b^4 v_l/(l(l+1)) = 0.432240   exact/small-l law = 1.005075   exact/uniform = 1.000003   alpha_eff = 0.8200
+  l=  300  b^4 v_l/(l(l+1)) = 0.267729   exact/small-l law = 1.046888   exact/uniform = 1.000004   alpha_eff = 0.7354
+  l= 1000  b^4 v_l/(l(l+1)) = 0.121237   exact/small-l law = 1.885350   exact/uniform = 1.000003   alpha_eff = 0.6040
+  l= 2000  b^4 v_l/(l(l+1)) = 0.066955   exact/small-l law = -1.456390   exact/uniform = 1.000003   alpha_eff = 0.5439
+  l= 5000  b^4 v_l/(l(l+1)) = 0.027936   exact/small-l law = -0.145668   exact/uniform = 1.000003   alpha_eff = 0.5093
+  fit l<=100: v_l b^4/(l(l+1)) = A - B psi(l+1): A=1.16235 B=0.15853 (theory A=1.16379, B=1/2pi=0.15915), max rel res 1.8e-03
+
+delta = eps = 1, b = 2000  (delta/b = 0.0005)
+  v_l/(l(l+1)) ratio  l=1 : l=2000 = 9.9523  (pure l(l+1) would give 1)
+  l=    1  b^4 v_l/(l(l+1)) = 1.206819   exact/small-l law = 1.000002   exact/uniform = 0.997723   alpha_eff = 0.9379
+  l=    2  b^4 v_l/(l(l+1)) = 1.127242   exact/small-l law = 1.000002   exact/uniform = 0.999085   alpha_eff = 0.9333
+  l=    5  b^4 v_l/(l(l+1)) = 1.002574   exact/small-l law = 1.000005   exact/uniform = 0.999784   alpha_eff = 0.9215
+  l=   10  b^4 v_l/(l(l+1)) = 0.899826   exact/small-l law = 1.000015   exact/uniform = 0.999935   alpha_eff = 0.9118
+  l=   30  b^4 v_l/(l(l+1)) = 0.730236   exact/small-l law = 1.000118   exact/uniform = 0.999992   alpha_eff = 0.8912
+  l=  100  b^4 v_l/(l(l+1)) = 0.541059   exact/small-l law = 1.001265   exact/uniform = 1.000000   alpha_eff = 0.8540
+  l=  300  b^4 v_l/(l(l+1)) = 0.370225   exact/small-l law = 1.011392   exact/uniform = 1.000001   alpha_eff = 0.7940
+  l= 1000  b^4 v_l/(l(l+1)) = 0.199027   exact/small-l law = 1.139756   exact/uniform = 1.000001   alpha_eff = 0.6816
+  l= 2000  b^4 v_l/(l(l+1)) = 0.121261   exact/small-l law = 1.884552   exact/uniform = 1.000001   alpha_eff = 0.6040
+  l= 5000  b^4 v_l/(l(l+1)) = 0.054470   exact/small-l law = -0.668637   exact/uniform = 1.000001   alpha_eff = 0.5312
+  fit l<=200: v_l b^4/(l(l+1)) = A - B psi(l+1): A=1.27242 B=0.15858 (theory A=1.27411, B=1/2pi=0.15915), max rel res 1.8e-03
+
+delta = 0.1 b  (delta/b = 0.1)
+  v_l/(l(l+1)) ratio  l=1 : l=2000 = 529.9010  (pure l(l+1) would give 1)
+  l=    1  b^4 v_l/(l(l+1)) = 0.385260   exact/small-l law = 1.059675   exact/uniform = 1.039895   alpha_eff = 0.7912
+  l=    2  b^4 v_l/(l(l+1)) = 0.306289   exact/small-l law = 1.078532   exact/uniform = 1.041233   alpha_eff = 0.7619
+  l=    5  b^4 v_l/(l(l+1)) = 0.194386   exact/small-l law = 1.220137   exact/uniform = 1.038519   alpha_eff = 0.6712
+  l=   10  b^4 v_l/(l(l+1)) = 0.120761   exact/small-l law = 2.135123   exact/uniform = 1.035160   alpha_eff = 0.5977
+  l=   30  b^4 v_l/(l(l+1)) = 0.046568   exact/small-l law = -0.411734   exact/uniform = 1.031946   alpha_eff = 0.5219
+  l=  100  b^4 v_l/(l(l+1)) = 0.014438   exact/small-l law = -0.047669   exact/uniform = 1.031257   alpha_eff = 0.5024
+  l=  300  b^4 v_l/(l(l+1)) = 0.004839   exact/small-l law = -0.010140   exact/uniform = 1.031189   alpha_eff = 0.5003
+  l= 1000  b^4 v_l/(l(l+1)) = 0.001454   exact/small-l law = -0.002174   exact/uniform = 1.031181   alpha_eff = 0.5000
+  l= 2000  b^4 v_l/(l(l+1)) = 0.000727   exact/small-l law = -0.000933   exact/uniform = 1.031181   alpha_eff = 0.5000
+  l= 5000  b^4 v_l/(l(l+1)) = 0.000291   exact/small-l law = -0.000315   exact/uniform = 1.031181   alpha_eff = 0.5000
+  (small-l law needs delta/b << 1/l: not applicable here beyond l ~ 1)
+
+delta = 0.03 b  (delta/b = 0.03)
+  v_l/(l(l+1)) ratio  l=1 : l=2000 = 236.9003  (pure l(l+1) would give 1)
+  l=    1  b^4 v_l/(l(l+1)) = 0.558233   exact/small-l law = 1.005496   exact/uniform = 0.999516   alpha_eff = 0.8607
+  l=    2  b^4 v_l/(l(l+1)) = 0.479020   exact/small-l law = 1.007180   exact/uniform = 1.002171   alpha_eff = 0.8438
+  l=    5  b^4 v_l/(l(l+1)) = 0.357212   exact/small-l law = 1.017891   exact/uniform = 1.003448   alpha_eff = 0.7890
+  l=   10  b^4 v_l/(l(l+1)) = 0.261995   exact/small-l law = 1.055675   exact/uniform = 1.003520   alpha_eff = 0.7312
+  l=   30  b^4 v_l/(l(l+1)) = 0.130418   exact/small-l law = 1.661058   exact/uniform = 1.003108   alpha_eff = 0.6135
+  l=  100  b^4 v_l/(l(l+1)) = 0.045753   exact/small-l law = -0.411231   exact/uniform = 1.002777   alpha_eff = 0.5229
+  l=  300  b^4 v_l/(l(l+1)) = 0.015641   exact/small-l law = -0.054768   exact/uniform = 1.002717   alpha_eff = 0.5030
+  l= 1000  b^4 v_l/(l(l+1)) = 0.004711   exact/small-l law = -0.009875   exact/uniform = 1.002710   alpha_eff = 0.5003
+  l= 2000  b^4 v_l/(l(l+1)) = 0.002356   exact/small-l law = -0.004012   exact/uniform = 1.002709   alpha_eff = 0.5001
+  l= 5000  b^4 v_l/(l(l+1)) = 0.000943   exact/small-l law = -0.001286   exact/uniform = 1.002709   alpha_eff = 0.5000
+  (small-l law needs delta/b << 1/l: not applicable here beyond l ~ 1)

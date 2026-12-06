@@ -1,0 +1,48 @@
+
+=== hard cutoff ===
+  b : [  10.   20.   37.   67.  122.  221.  401.  727. 1318. 4743.]
+  D : [2.190651 1.977565 1.885703 1.836918 1.808326 1.791106 1.780014 1.772437
+ 1.766886 1.758446]
+  b>= 20 [1,1/b,lnb                           ] coef(ln b) = -0.00519  rms 3.1e-04
+  b>= 20 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -0.14716  rms 3.1e-04
+  b>= 20 [1,1/b,lnb,lnlnb                     ] coef(ln b) = -0.00342  rms 2.5e-04
+  b>= 20 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.02580  rms 1.9e-04
+  b>= 20 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = -0.00163  rms 2.5e-04
+  b>=100 [1,1/b,lnb                           ] coef(ln b) = -0.00490  rms 2.1e-04
+  b>=100 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -40.30752  rms 9.8e-05
+  b>=100 [1,1/b,lnb,lnlnb                     ] coef(ln b) = -0.00036  rms 8.6e-06
+  b>=100 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.00261  rms 2.0e-06
+  b>=100 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = -0.00009  rms 7.9e-06
+  b>=500 [1,1/b,lnb                           ] coef(ln b) = -0.00445  rms 6.7e-05
+  b>=500 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -426.86473  rms 2.7e-05
+  b>=500 [1,1/b,lnb,lnlnb                     ] coef(ln b) = +0.00007  rms 1.9e-06
+  b>=500 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.00258  rms 6.5e-07
+  b>=500 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = +0.00011  rms 1.9e-06
+  b>= 20 [1,1/b,lnlnb,1/lnb                   ] no ln b: rms 2.4e-04  coefs [ 1.9299  3.9425 -0.068  -0.2274]
+  b>= 20 [1,1/b,1/lnb (lnln fixed -1/24)      ] no ln b: rms 3.8e-04  coefs [ 1.8514  3.6494 -0.0367]
+  b>=100 [1,1/b,lnlnb,1/lnb                   ] no ln b: rms 7.6e-06  coefs [ 1.8532  3.4847 -0.0432 -0.0271]
+  b>=100 [1,1/b,1/lnb (lnln fixed -1/24)      ] no ln b: rms 1.1e-05  coefs [ 1.8484  3.4507 -0.0144]
+
+=== smooth cutoff ===
+  b : [  10.   20.   37.   67.  122.  221.  401.  727. 1318. 4743.]
+  D : [1.940387 1.83419  1.78821  1.76296  1.747288 1.737072 1.729841 1.724386
+ 1.720004 1.712602]
+  b>= 20 [1,1/b,lnb                           ] coef(ln b) = -0.00534  rms 3.5e-04
+  b>= 20 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -1.55538  rms 3.1e-04
+  b>= 20 [1,1/b,lnb,lnlnb                     ] coef(ln b) = -0.00224  rms 1.6e-04
+  b>= 20 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.01658  rms 1.2e-04
+  b>= 20 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = -0.00103  rms 1.6e-04
+  b>=100 [1,1/b,lnb                           ] coef(ln b) = -0.00491  rms 2.1e-04
+  b>=100 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -41.46571  rms 9.8e-05
+  b>=100 [1,1/b,lnb,lnlnb                     ] coef(ln b) = -0.00026  rms 6.4e-06
+  b>=100 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.00194  rms 1.2e-06
+  b>=100 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = -0.00004  rms 5.7e-06
+  b>=500 [1,1/b,lnb                           ] coef(ln b) = -0.00445  rms 6.8e-05
+  b>=500 [1,1/b,1/b^2,lnb                     ] coef(ln b) = -427.78330  rms 2.7e-05
+  b>=500 [1,1/b,lnb,lnlnb                     ] coef(ln b) = +0.00007  rms 1.9e-06
+  b>=500 [1,1/b,lnb,lnlnb,1/lnb               ] coef(ln b) = +0.00247  rms 6.7e-07
+  b>=500 [1,1/b,lnb,1/lnb (lnln fixed -1/24)  ] coef(ln b) = +0.00012  rms 1.8e-06
+  b>= 20 [1,1/b,lnlnb,1/lnb                   ] no ln b: rms 1.5e-04  coefs [ 1.8545  1.8533 -0.0584 -0.1488]
+  b>= 20 [1,1/b,1/lnb (lnln fixed -1/24)      ] no ln b: rms 2.4e-04  coefs [ 1.8048  1.6675 -0.0279]
+  b>=100 [1,1/b,lnlnb,1/lnb                   ] no ln b: rms 5.6e-06  coefs [ 1.8052  1.5582 -0.0424 -0.0199]
+  b>=100 [1,1/b,1/lnb (lnln fixed -1/24)      ] no ln b: rms 6.8e-06  coefs [ 1.8029  1.5417 -0.0137]

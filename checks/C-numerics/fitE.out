@@ -1,0 +1,44 @@
+
+=== delta = eps, hard cutoff;  S_A has c_A = 2/3 exactly ===
+  P                      b>=  20 : c(total fit) =   +0.3316 | c_B(fit of S-S_A)+c_A =   +0.3319  rms 3.0e-03
+  P                      b>=  50 : c(total fit) =   +0.4325 | c_B(fit of S-S_A)+c_A =   +0.4326  rms 5.3e-04
+  P                      b>= 100 : c(total fit) =   +0.4806 | c_B(fit of S-S_A)+c_A =   +0.4807  rms 1.1e-04
+  P                      b>= 200 : c(total fit) =   +0.5132 | c_B(fit of S-S_A)+c_A =   +0.5133  rms 1.6e-05
+  P+1/b                  b>=  20 : c(total fit) =   +0.5798 | c_B(fit of S-S_A)+c_A =   +0.5795  rms 3.5e-05
+  P+1/b                  b>=  50 : c(total fit) =   +0.5767 | c_B(fit of S-S_A)+c_A =   +0.5766  rms 3.9e-06
+  P+1/b                  b>= 100 : c(total fit) =   +0.5797 | c_B(fit of S-S_A)+c_A =   +0.5796  rms 1.3e-06
+  P+1/b                  b>= 200 : c(total fit) =   +0.5837 | c_B(fit of S-S_A)+c_A =   +0.5836  rms 2.2e-07
+  P+lnln                 b>=  20 : c(total fit) =   +1.0635 | c_B(fit of S-S_A)+c_A =   +1.0620  rms 2.2e-04 coef(lnln b)=-1.9951
+  P+lnln                 b>=  50 : c(total fit) =   +0.9272 | c_B(fit of S-S_A)+c_A =   +0.9266  rms 2.9e-05 coef(lnln b)=-1.5745
+  P+lnln                 b>= 100 : c(total fit) =   +0.8569 | c_B(fit of S-S_A)+c_A =   +0.8566  rms 4.8e-06 coef(lnln b)=-1.3303
+  P+lnln                 b>= 200 : c(total fit) =   +0.8060 | c_B(fit of S-S_A)+c_A =   +0.8059  rms 5.2e-07 coef(lnln b)=-1.1370
+  P+lnln+1/lnb           b>=  20 : c(total fit) =   +0.5430 | c_B(fit of S-S_A)+c_A =   +0.5453  rms 4.2e-07 coef(lnln b)=+1.0218
+  P+lnln+1/lnb           b>=  50 : c(total fit) =   +0.5395 | c_B(fit of S-S_A)+c_A =   +0.5407  rms 4.9e-08 coef(lnln b)=+1.0450
+  P+lnln+1/lnb           b>= 100 : c(total fit) =   +0.5395 | c_B(fit of S-S_A)+c_A =   +0.5402  rms 1.8e-08 coef(lnln b)=+1.0449
+  P+lnln+1/lnb           b>= 200 : c(total fit) =   +0.5452 | c_B(fit of S-S_A)+c_A =   +0.5460  rms 9.4e-09 coef(lnln b)=+0.9988
+  P+lnln+1/lnb+b/lnb     b>=  20 : c(total fit) =   +0.5454 | c_B(fit of S-S_A)+c_A =   +0.5499  rms 3.9e-07 coef(lnln b)=+1.0122
+  P+lnln+1/lnb+b/lnb     b>=  50 : c(total fit) =   +0.5427 | c_B(fit of S-S_A)+c_A =   +0.5456  rms 4.0e-08 coef(lnln b)=+1.0294
+  P+lnln+1/lnb+b/lnb     b>= 100 : c(total fit) =   +0.5258 | c_B(fit of S-S_A)+c_A =   +0.5284  rms 4.3e-09 coef(lnln b)=+1.1220
+  P+lnln+1/lnb+b/lnb     b>= 200 : c(total fit) =   +0.5111 | c_B(fit of S-S_A)+c_A =   +0.5208  rms 4.7e-09 coef(lnln b)=+1.2138
+
+=== delta = eps, smooth cutoff;  S_A has c_A = 4/3 exactly ===
+  P                      b>=  20 : c(total fit) =   +1.1104 | c_B(fit of S-S_A)+c_A =   +1.1037  rms 1.6e-03
+  P                      b>=  50 : c(total fit) =   +1.1639 | c_B(fit of S-S_A)+c_A =   +1.1596  rms 2.9e-04
+  P                      b>= 100 : c(total fit) =   +1.1902 | c_B(fit of S-S_A)+c_A =   +1.1872  rms 6.2e-05
+  P                      b>= 200 : c(total fit) =   +1.2087 | c_B(fit of S-S_A)+c_A =   +1.2066  rms 9.7e-06
+  P+1/b                  b>=  20 : c(total fit) =   +1.2415 | c_B(fit of S-S_A)+c_A =   +1.2406  rms 1.4e-05
+  P+1/b                  b>=  50 : c(total fit) =   +1.2422 | c_B(fit of S-S_A)+c_A =   +1.2418  rms 5.2e-06
+  P+1/b                  b>= 100 : c(total fit) =   +1.2459 | c_B(fit of S-S_A)+c_A =   +1.2457  rms 1.5e-06
+  P+1/b                  b>= 200 : c(total fit) =   +1.2502 | c_B(fit of S-S_A)+c_A =   +1.2501  rms 2.3e-07
+  P+lnln                 b>=  20 : c(total fit) =   +1.4973 | c_B(fit of S-S_A)+c_A =   +1.5075  rms 1.1e-04 coef(lnln b)=-1.0546
+  P+lnln                 b>=  50 : c(total fit) =   +1.4326 | c_B(fit of S-S_A)+c_A =   +1.4417  rms 1.3e-05 coef(lnln b)=-0.8553
+  P+lnln                 b>= 100 : c(total fit) =   +1.4021 | c_B(fit of S-S_A)+c_A =   +1.4097  rms 2.0e-06 coef(lnln b)=-0.7494
+  P+lnln                 b>= 200 : c(total fit) =   +1.3812 | c_B(fit of S-S_A)+c_A =   +1.3873  rms 2.1e-07 coef(lnln b)=-0.6699
+  P+lnln+1/lnb           b>=  20 : c(total fit) =   +1.2440 | c_B(fit of S-S_A)+c_A =   +1.2514  rms 2.9e-06 coef(lnln b)=+0.4134
+  P+lnln+1/lnb           b>=  50 : c(total fit) =   +1.2622 | c_B(fit of S-S_A)+c_A =   +1.2639  rms 1.9e-07 coef(lnln b)=+0.2958
+  P+lnln+1/lnb           b>= 100 : c(total fit) =   +1.2701 | c_B(fit of S-S_A)+c_A =   +1.2690  rms 2.7e-08 coef(lnln b)=+0.2386
+  P+lnln+1/lnb           b>= 200 : c(total fit) =   +1.2769 | c_B(fit of S-S_A)+c_A =   +1.2743  rms 1.0e-08 coef(lnln b)=+0.1844
+  P+lnln+1/lnb+b/lnb     b>=  20 : c(total fit) =   +1.1999 | c_B(fit of S-S_A)+c_A =   +1.2196  rms 9.2e-07 coef(lnln b)=+0.5910
+  P+lnln+1/lnb+b/lnb     b>=  50 : c(total fit) =   +1.2402 | c_B(fit of S-S_A)+c_A =   +1.2501  rms 3.1e-08 coef(lnln b)=+0.4045
+  P+lnln+1/lnb+b/lnb     b>= 100 : c(total fit) =   +1.2501 | c_B(fit of S-S_A)+c_A =   +1.2547  rms 5.4e-09 coef(lnln b)=+0.3509
+  P+lnln+1/lnb+b/lnb     b>= 200 : c(total fit) =   +1.2554 | c_B(fit of S-S_A)+c_A =   +1.2596  rms 4.5e-09 coef(lnln b)=+0.3199

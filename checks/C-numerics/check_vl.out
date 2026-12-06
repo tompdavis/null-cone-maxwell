@@ -1,0 +1,19 @@
+dp=0.1  2*int_0^inf H = 1.06423084764542 (should be 1)
+dp=0.01  2*int_0^inf H = 1.00060039030027 (should be 1)
+dp=0.0005  2*int_0^inf H = 1.00000150000243 (should be 1)
+dp=0.1 l=1  g_l=7.705190949788937e-01  mpmath=7.705190949790268e-01  rel.diff=-1.73e-13  leading-approx=7.409582e-01
+dp=0.1 l=2  g_l=1.837731167698664e+00  mpmath=1.837731167698978e+00  rel.diff=-1.71e-13  leading-approx=1.764956e+00
+dp=0.1 l=10  g_l=1.328369199790888e+01  mpmath=1.328369199791112e+01  rel.diff=-1.69e-13  leading-approx=1.283250e+01
+dp=0.1 l=50  g_l=7.277308306901324e+01  mpmath=7.277308306901990e+01  rel.diff=-9.16e-14  leading-approx=7.055231e+01
+dp=0.01 l=1  g_l=1.460982888967433e+00  mpmath=1.460982888967691e+00  rel.diff=-1.77e-13  leading-approx=1.465741e+00
+dp=0.01 l=2  g_l=3.905931164101965e+00  mpmath=3.905931164102652e+00  rel.diff=-1.76e-13  leading-approx=3.910149e+00
+dp=0.01 l=10  g_l=4.681258782542658e+01  mpmath=4.681258782543457e+01  rel.diff=-1.71e-13  leading-approx=4.679725e+01
+dp=0.01 l=50  g_l=5.046567435499809e+02  mpmath=5.046567435500117e+02  rel.diff=-6.10e-14  leading-approx=5.044685e+02
+dp=0.1 {'h': 0.01}: max|dlog g| = 3.59e-13
+dp=0.1 {'nphi': 400}: max|dlog g| = 1.02e-14
+dp=0.1 {'nr': 200}: max|dlog g| = 1.42e-14
+dp=0.1 {'umin': np.float64(-39.14394658089878)}: max|dlog g| = 4.88e-15
+dp=0.0005 {'h': 0.01}: max|dlog g| = 3.59e-13
+dp=0.0005 {'nphi': 400}: max|dlog g| = 4.12e-14
+dp=0.0005 {'nr': 200}: max|dlog g| = 1.42e-14
+dp=0.0005 {'umin': np.float64(-39.14394658089878)}: max|dlog g| = 5.55e-15
