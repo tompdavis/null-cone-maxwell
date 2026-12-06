@@ -53,3 +53,16 @@ giving something like renormalization in the sense of Tao's smoothed sums (zeta(
 - Tom asked for checkpoint commits and this history file, and to proceed to the harder calculation:
   the corner sum with the paper's physical truncation (photon T_kk in the focusing factor, clock bound)
   instead of heat-kernel regularization (workstream G).
+
+## 8. The harder calculation: the paper's physical truncation (14:25-)
+- Read the paper's App. D.3. The truncation is a budget on the focusing functional, sum n_i nu_i <= Q_*,
+  not a sharp cutoff; it gives log d(s) <~ (s Q_*)^{3/4}.
+- Derived (scaling level): photons enter the same budget with the same nu scaling as gravitons, so the
+  diamond's Hilbert space stays finite with a photon. No separate regulator needed (derivations §5.2).
+- The budget's characteristic wavelength is sqrt(l_P b), matching the estimate in Doc §3.
+- CHANGED our understanding: the paper does not compute its Sen coefficient from this truncation. It uses the
+  heat kernel with a proper-time cutoff at l_P (its §5.5). So "redo the sum with the physical truncation"
+  is not something the paper does even for gravity.
+- New open question, about the paper itself: do zero-point fluctuations count against the focusing budget?
+  If not (R1), the Sen test passes as in §6. If so (R2), the logarithmic window shrinks to
+  sqrt(l_P b)..b and every coefficient halves, including the paper's own 106/45.

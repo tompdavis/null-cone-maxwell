@@ -280,6 +280,94 @@ of $-\tfrac{26}{90}-1$. The two bookkeepings agree on the passing case and disag
 failing alternative; that value should be regarded as undetermined. It no longer matters for the verdict,
 because the paper's rule selects the fixed-charge treatment.
 
+
+\section{The paper's physical truncation, with photons (Workstream G)}
+\subsection{What the paper's truncation is}
+From the paper's App.~D.3: at fixed $s$ the clock bound $\bar u_*\le\ell(\mathcal D)$ limits the focusing
+functional (D.40),
+\begin{equation}
+Q[h]=\sum_I\int_\epsilon^1dv\Big(|\varpi_I|^2+\frac{v^2}{8}|\partial_vh_I|^2\Big)\le Q_* ,
+\end{equation}
+and the allowed states are those whose occupation numbers obey $\sum_in_i\nu_i\le Q_*$, where a graviton in
+mode $i$ raises $Q$ by $\nu_i$. With (D.41), $\nu\sim\big(|k|+j(j+1)/|k|\big)/s$, so (D.45)--(D.46)
+\begin{equation}
+\#\{i:\nu_i\le\nu\}\le C_\epsilon(s\nu)^3,\qquad \ln d(s)\lesssim 1+(sQ_*)^{3/4},\qquad \beta=(s^3/Q_*)^{1/4}.
+\end{equation}
+Two features matter below. (i) This is a \emph{budget} on excitations, i.e.\ a Boltzmann-type weight
+$e^{-\beta\nu_i}$, not a sharp mode cutoff. (ii) The paper uses it to prove finiteness (D.47)--(D.49). It does
+\emph{not} use it to compute the logarithm: in \S5.5 the coefficient comes from the $\tau$-independent term of
+the graviton and ghost heat kernel, ``integration with $d\tau/(2\tau)$ yields the factor $\log(b/\ell_P)$''.
+
+\subsection{Photons in the focusing budget (own derivation, scaling level)}
+With matter the Raychaudhuri equation replaces $\sigma_{ab}\sigma^{ab}\to\sigma_{ab}\sigma^{ab}+8\pi G_NT_{\ell\ell}$.
+Since $\tfrac{v^2}{8}|\partial_vh|^2=\tfrac{v^2}{2}\sigma^2$ in (D.40), the photon adds
+$4\pi G_Nv^2T_{vv}$. Using Claim~1, $T_{vv}=\vr^{-2}\qb^{AB}\partial_vA_A\partial_vA_B$ with
+$\vr\simeq\vr_Sv$, and $4\pi G_N\hbar/\vr_S^2=4\pi^2/s$:
+\begin{equation}
+Q_\gamma[a]=\frac{4\pi^2}{s}\sum_{I}\int_\epsilon^1dv\,|\partial_va_I|^2+(\text{cross-focusing term}),
+\qquad I=(j,m,p),\ j\ge1 .
+\end{equation}
+The symplectic form \eqref{eq:theta} fixes $|k||a_I|^2\sim\hbar$ per photon of radial frequency $k$
+(no factor of $s$), so the first term gives $\nu^\gamma\sim|k|/s$. The cross-focusing equation (3.57d)
+acquires $-8\pi G_NT_{\ell n}$, which contains the square of the radial field; by the Gauss constraint
+\eqref{eq:flm} that is $\propto j(j+1)|a_I|^2$, giving $\nu^\gamma\sim j(j+1)/(s|k|)$. Hence
+\begin{equation}
+\nu^\gamma_{k,j}\sim\frac1s\Big(|k|+\frac{j(j+1)}{|k|}\Big),
+\end{equation}
+the same scaling as the graviton's (D.41). (Check of the count: $\#\{\nu\le\nu_0\}\simeq
+\int_0^{s\nu_0}dk\,(k\,s\nu_0)=\tfrac12(s\nu_0)^3$.)
+\begin{claim}[Finiteness extends to photons]
+With $N_{\rm pol}=2+2$ polarizations (graviton + photon) sharing one budget $Q_*$, the paper's argument gives
+$\ln d(s)\lesssim 1+(2^{1/3}\,sQ_*)^{3/4}$: the Hilbert space of the diamond stays finite dimensional. The
+photon needs no regulator of its own.\end{claim}
+\noindent This is the precise sense in which the paper supplies a natural cutoff for the photon: the photon's own
+stress-energy focuses the generators and uses up the same clock budget.
+Caveats: scaling-level only; the cross-focusing coefficient was not computed; charged matter is not
+included.
+
+\subsection{The scale of the truncation}
+The budget acts like a temperature $1/\beta$ in the variable $\nu$. Typical allowed quanta have
+$\nu\sim1/\beta$, i.e.
+\begin{equation}
+k_*\sim\frac{s}{\beta}=(sQ_*)^{1/4},\qquad
+\lambda_*\sim\frac{b}{k_*}\sim\frac{b}{s^{1/4}}\sim\sqrt{\ell_Pb}.
+\end{equation}
+This reproduces, from the paper's own counting, the estimate of Doc \S3 ($N_*\sim s^{1/4}$,
+Cohen--Kaplan--Nelson scale). For a solar-mass black hole $\lambda_*\sim2\times10^{-16}$\,m.
+
+\subsection{Consequence for the Sen test: a question for the paper itself}
+The Sen logarithm comes from modes with wavelengths $\ell_P\ll\lambda\ll b$: each decade contributes equally.
+It is universal only if the regulator acts locally at a $b$-independent scale. The paper's truncation scale
+$\lambda_*\sim\sqrt{\ell_Pb}$ depends on $b$. There are two readings.
+\begin{itemize}
+\item[(R1)] \emph{The budget constrains real excitations only} (occupation numbers $n_i\ge1$, as in D.45), and
+the one-loop determinant around the saddle is unaffected for $\ell_P\ll\lambda$. Then \S5.5 stands, the window
+is intact, and the photon result of Section~4 follows: $c_M=199/90$.
+\item[(R2)] \emph{Zero-point shear and field fluctuations also count against the budget} (as Weyl ordering of
+$\hat\Xi$ suggests: $\langle\Xi\rangle\sim N^2L^2/s$, Doc \S3). Then modes with
+$\lambda<\sqrt{\ell_Pb}$ are suppressed, the logarithmic window shrinks to $\sqrt{\ell_Pb}\ll\lambda\ll b$, and
+the heat-kernel part of \emph{every} field's coefficient is halved, since
+$\ln(b/\sqrt{\ell_Pb})=\tfrac12\ln(b/\ell_P)$. That would change the paper's own pure-gravity $106/45$ and
+contradict its agreement with Sen.
+\end{itemize}
+The paper's (D.45) and \S5.5 implicitly assume (R1). We could not find where the paper shows that the
+zero-point contribution to $\hat\Xi$ is harmless for the one-loop determinant; its footnote 18 raises the
+related convergence of (4.33) as a conjecture (``If it tends to zero \dots'').
+\textbf{So condition 3 of Section~4 cannot be discharged by a calculation within the paper's framework as
+published.} It reduces to (R1) versus (R2), which is a question about the gravity sector already, not about
+the photon.
+
+\subsection{Summary of the test}
+\begin{center}
+\begin{tabular}{lll}
+Step & Status & Depends on\\\hline
+Photon obeys the focusing budget, Hilbert space finite & derived (scaling) & D.3 of the paper\\
+Zero-mode correction $=0$ & derived & paper's (D.56)--(D.65)\\
+Local coefficient $-26/90$ incl.\ edge term & standard, assumed & (R1)\\
+$c_M=199/90$ & conditional pass & (R1)\\
+\end{tabular}
+\end{center}
+
 \section{Open points}
 \begin{itemize}
 \item Assumption 1: $\ell$-independent widths for the true state; corrections of the $-\psi(\ell+1)$ type would

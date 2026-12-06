@@ -16,8 +16,9 @@ Target: C_local = 398/90, i.e. c_M = 199/90 in the paper's variables (pure gravi
 Conditional pass. Applying the paper's own fixed-charge zero-mode prescription (its eqs. D.56–D.65) to the
 Coulomb mode gives a Jacobian J_Q ∝ b/l_P (+1) and a removed mode (-1): net zero, so the photon contributes
 the local coefficient -26/90 and c_M = 199/90, Sen's value. Conditions and caveats are in
-`derivations/null-maxwell-corner.tex` §4. Not yet done: the same sum with the paper's physical (focusing)
-truncation in place of heat-kernel regularization.
+`derivations/null-maxwell-corner.tex` §4. Photons obey the paper's focusing budget, so the Hilbert space stays finite (§5). Open: whether zero-point
+fluctuations count against that budget; if they do, the log window halves for every field, gravity included.
+See `HISTORY.md` for the full sequence of results and corrections.
 
 ## Ground rules
 Separate what a source states from our own derivation and from assumptions. Every number has a script.
